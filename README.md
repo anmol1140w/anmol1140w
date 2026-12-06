@@ -1,112 +1,93 @@
 <div align="center">
 
-# 👋 Hey there, I'm Anmol Srivastava
-### AI & Deep Learning Researcher · Systems & Agentic Architect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/anmol-srivastava-1140w)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/anmol1140w)
-[![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/anmol1140w.bsky.social)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:dragzw1@gmail.com)
-[![Behance](https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white)](https://behance.net/anmolsrivastava22)
+<img src="./assets/hero.svg" alt="Anmol Srivastava Portfolio Hero" width="100%" />
 
 <br/>
 
-> *“I enjoy implementing cutting-edge research papers from scratch more than using off-the-shelf black boxes.”*
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Applied+AI+%26+Evidence-Grounded+RAG+Engineer;Computer+Vision+%26+Self-Supervised+Learning+(MAE+%2F+ViT+%2F+Diffusion);Agentic+AI+Workflows%2C+Tool+Verification+%26+ML+Systems;First+Runner-Up+%40+CODEYUDH%2C+Chandigarh+University+(AdaptEd_Shifu)" alt="Dynamic Role Tagline" />
+</a>
+
+<br/>
+
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-ANMOL1140W-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/ANMOL1140W)
+[![GitHub](https://img.shields.io/badge/GitHub-anmol1140w-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anmol1140w)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anmol%20Srivastava-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anmol-srivastava-1140w)
+[![X](https://img.shields.io/badge/X-@anmol1140w-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/anmol1140w)
+[![Bluesky](https://img.shields.io/badge/Bluesky-anmol1140w-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/anmol1140w.bsky.social)
+[![Email](https://img.shields.io/badge/Email-dragzw1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dragzw1@gmail.com)
+[![Behance](https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://behance.net/anmolsrivastava22)
 
 </div>
 
 ---
 
-### 🔬 What I'm Focused On
+### 🧠 Engineering Focus
 
-- 🔭 **Self-Supervised Representation Learning:** Implementing Masked Autoencoders (MAE) and Vision Transformers (ViTs) from scratch with PyTorch.
-- 🛰️ **Geospatial & Space AI:** Space Weather Forecasting and satellite imagery feature extraction using deep neural architectures.
-- ⚡ **Agentic AI & Systems:** Engineering sovereign, deterministic multi-agent workbenches and high-performance system tooling.
-- 🩺 **Medical Imaging & Diffusion Models:** Reproducing and adapting dual-branch conditional diffusion models (DiffMIC-v2) for clinical diagnostics.
-
----
-
-### 🚀 Featured Open Source Work
-
-| Project | Highlights | Tech Stack |
-| :--- | :--- | :--- |
-| **[mae-remote-sensing](https://github.com/anmol1140w/mae-remote-sensing)** | PyTorch implementation of Masked Autoencoders (MAE) for self-supervised representation learning on multi-spectral satellite imagery. | `PyTorch` `ViT` `MAE` `Computer Vision` |
-| **[DiffMICv2_APTOS2019](https://github.com/anmol1140w/DiffMICv2_APTOS2019)** | Dual-branch conditional diffusion model adapted for diabetic retinopathy grading and medical classification on APTOS2019. | `PyTorch` `Diffusion Models` `EfficientSAM` |
-| **[agentic-aegis](https://github.com/anmol1140w/agentic-aegis)** | Sovereign local-first multi-agent workbench providing routing, state-machine execution, and sandbox verification. | `Python` `Multi-Agent` `System Design` |
-| **[Cairn — Knowledge Graph](https://github.com/anmol1140w/Cairn--Public-Knowledge-Graph)** | Public Knowledge Graph search engine tracing facts across research papers, news, and patents with source attribution. | `TypeScript` `Knowledge Graph` `Search` |
-| **[SpeedyTech](https://github.com/anmol1140w/SpeedyTech)** | Google Solution Challenge 2026 entry — smart volunteer coordination and real-time resource allocation platform. | `Python` `Fullstack` `Resource Allocation` |
-| **[vyom_compilers](https://github.com/anmol1140w/vyom_compilers)** | Local-first invoice document intelligence and deterministic data extraction engine backed by SQLite. | `Python` `Document AI` `SQLite` |
+- **Evidence-Grounded RAG & Claim Verification:** Hybrid dense (`BGE-M3`) + lexical (`BM25`) retrieval with weighted Reciprocal Rank Fusion, deterministic + LLM entailment verification, and strict out-of-scope abstention.
+- **Computer Vision & Representation Learning:** PyTorch Masked Autoencoders (`MAE`) for remote sensing, hybrid `EFFResNet-ViT` medical classifiers, and diffusion trajectory modeling (`DiffMIC-v2`).
+- **Agentic AI & Verification Systems:** Tool-use routing, deterministic state verification, sandboxed execution, and reproducible evaluation suites.
+- **Confirmed Achievement:** **First Runner-Up at CODEYUDH, Chandigarh University** for **[`AdaptEd_Shifu`](https://adapt-ed-shifu.vercel.app)**.
 
 ---
 
-### 🛠️ Tech Stack & Tooling
+### 🚀 Live Deployed AI & ML Systems
 
-<div align="left">
-
-**Deep Learning & Vision**  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-
-**Languages & Systems**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Backend, Data & Cloud**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-
-</div>
+| System | What It Does | Live App / HF Hub | Source |
+| :--- | :--- | :--- | :--- |
+| **Constitution of India RAG** | Hybrid retrieval + 5-step claim-level citation verification (`Recall@5=0.972`, `MRR=0.983`, `nDCG@5=0.965`) | [Vercel App](https://constitution-rag-vert.vercel.app) · [HF Dataset](https://huggingface.co/datasets/ANMOL1140W/constitution-of-india-rag) | [GitHub](https://github.com/anmol1140w/constitution-rag) |
+| **BioRAG-Hybrid Evaluation** | Biomedical BM25 + subword cosine retrieval with HMM sentence-level evidence selection | [Vercel App](https://biorag-hybrid-evaluation.vercel.app) · [HF Dataset](https://huggingface.co/datasets/ANMOL1140W/biorag-hybrid-evaluation) | [GitHub](https://github.com/anmol1140w/BioRAG-Hybrid-Evaluation) |
+| **MAE Remote Sensing** | Self-supervised Masked Autoencoder (`EuroSAT`) for satellite representation learning | [HF Space](https://huggingface.co/spaces/ANMOL1140W/mae-remote-sensing) · [HF Model](https://huggingface.co/ANMOL1140W/mae-remote-sensing) | [GitHub](https://github.com/anmol1140w/mae-remote-sensing) |
+| **AI Crop-Safe Path Planning** | Static & online dynamic obstacle replanning (`BFS`, `DFS`, `Greedy`, `Crop-Safe A*`) | [HF Space](https://huggingface.co/spaces/ANMOL1140W/cropsafe-pathplanning) · [HF Dataset](https://huggingface.co/datasets/ANMOL1140W/cropsafe-pathplanning) | [GitHub](https://github.com/anmol1140w/AI_CropSafe_PathPlanning_Group4) |
+| **Summarizer Sentiments** | `google/flan-t5-small` multi-document summarization API with TF-IDF keyword fallback | [HF Space](https://huggingface.co/spaces/ANMOL1140W/summarizer_sentiments) | — |
+| **AdaptEd_Shifu** | Adaptive educational assessment platform (**First Runner-Up @ CODEYUDH**) | [Vercel App](https://adapt-ed-shifu.vercel.app) · [Render API](https://adapted-shifu.onrender.com) | [GitHub](https://github.com/anmol1140w/AdaptEd_Shifu) |
+| **Cairn Knowledge Graph** | Cross-domain public knowledge graph search with source attribution | [Vercel App](https://cairn-pkg.vercel.app) | [GitHub](https://github.com/anmol1140w/Cairn--Public-Knowledge-Graph) |
+| **AEGIS Workbench** | Sovereign local-first multi-agent workbench with typed tools & audit trail | — | [GitHub](https://github.com/anmol1140w/agentic-aegis) |
 
 ---
 
-
-
-### 📊 GitHub Activity & Metrics
+### 📊 Live GitHub & Hugging Face Visuals
 
 <div align="center">
 
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=anmol1140w&show_icons=true&theme=tokyonight&hide_border=true"
-    height="165"
-    alt="GitHub Stats"
-  />
+<img src="./assets/metrics-board.svg" alt="Dynamic GitHub & Hugging Face Metrics Board" width="100%" />
 
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=anmol1140w&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
-    alt="Top Languages"
-  />
+<br/><br/>
 
-</div>
-
-<div align="center">
-
-  <img
-    src="https://streak-stats.demolab.com/?user=anmol1140w&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak Stats"
-  />
+<img src="https://streak-stats.demolab.com/?user=anmol1140w&theme=tokyonight&hide_border=true&background=0B1120" alt="GitHub Streak Stats" />
 
 </div>
 
 ---
 
-<div align="center">
-  <sub>
-    Open to collaborations in Deep Learning Research,
-    Computer Vision, and AI Systems.
-  </sub>
-</div>
+### 🤗 Hugging Face Hub Assets (Auto-Synced)
+
+<!-- START_HF -->
+- **Models (2):** [`effresnet_vit_model_v1`](https://huggingface.co/ANMOL1140W/effresnet_vit_model_v1), [`mae-remote-sensing`](https://huggingface.co/ANMOL1140W/mae-remote-sensing)
+- **Datasets (3):** [`constitution-of-india-rag`](https://huggingface.co/datasets/ANMOL1140W/constitution-of-india-rag), [`cropsafe-pathplanning`](https://huggingface.co/datasets/ANMOL1140W/cropsafe-pathplanning), [`biorag-hybrid-evaluation`](https://huggingface.co/datasets/ANMOL1140W/biorag-hybrid-evaluation)
+- **Spaces (3):** [`summarizer_sentiments`](https://huggingface.co/spaces/ANMOL1140W/summarizer_sentiments), [`mae-remote-sensing`](https://huggingface.co/spaces/ANMOL1140W/mae-remote-sensing), [`cropsafe-pathplanning`](https://huggingface.co/spaces/ANMOL1140W/cropsafe-pathplanning)
+<!-- END_HF -->
+
+---
+
+### ⚡ Recent Public Repository Activity (Auto-Synced)
+
+<!-- START_ACTIVITY -->
+| Repository | Primary Language | Last Pushed | Summary |
+| :--- | :--- | :--- | :--- |
+| **[constitution-rag](https://github.com/anmol1140w/constitution-rag)** | `Python` | `2026-12-06` | Evidence-grounded, claim-verified RAG system & web app for the Constitution of India (HF Dat... |
+| **[TensorTonic-Solutions](https://github.com/anmol1140w/TensorTonic-Solutions)** | `Python` | `2026-12-05` | My solutions to TensorTonic problems |
+| **[AI_CropSafe_PathPlanning_Group4](https://github.com/anmol1140w/AI_CropSafe_PathPlanning_Group4)** | `Jupyter Notebook` | `2026-11-16` | Active engineering repository |
+| **[BioRAG-Hybrid-Evaluation](https://github.com/anmol1140w/BioRAG-Hybrid-Evaluation)** | `Python` | `2026-11-12` | Active engineering repository |
+| **[anmol1140w](https://github.com/anmol1140w/anmol1140w)** | `Markdown` | `2026-10-31` | Active engineering repository |
+| **[FutureStack](https://github.com/anmol1140w/FutureStack)** | `JavaScript` | `2026-10-24` | Active engineering repository |
+
+_Last automated sync: `2026-12-06 20:29 UTC`_
+<!-- END_ACTIVITY -->
+
+---
+
+### 🛠️ Core Stack
+
+**AI / ML & Retrieval:** `PyTorch` · `Transformers` · `Hugging Face Hub` · `LangGraph` · `ChromaDB` · `BM25 / RRF` · `Groq` · `Ollama` · `OpenCV` · `scikit-learn`  
+**Backend, Data & Infra:** `Python` · `C++` · `TypeScript` · `FastAPI` · `Next.js` · `PostgreSQL` · `Redis` · `Docker` · `GitHub Actions` · `Vercel` · `Render`

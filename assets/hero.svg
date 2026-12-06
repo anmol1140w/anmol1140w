@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-label="Anmol Srivastava Portfolio Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#111a2e"/>
+      <stop offset="100%" stop-color="#16223b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <rect width="880" height="200" rx="16" fill="url(#bgGrad)"/>
+  <rect width="880" height="200" rx="16" fill="url(#grid)" opacity="0.55"/>
+  <rect x="0" y="0" width="880" height="4" rx="2" fill="url(#accentGrad)"/>
+
+  <!-- Animated neural graph accent on the right -->
+  <g opacity="0.72" stroke="#38bdf8" stroke-width="1.2">
+    <line x1="680" y1="52" x2="755" y2="85"/>
+    <line x1="680" y1="52" x2="765" y2="142"/>
+    <line x1="695" y1="138" x2="755" y2="85"/>
+    <line x1="695" y1="138" x2="765" y2="142"/>
+    <line x1="755" y1="85" x2="825" y2="64"/>
+    <line x1="755" y1="85" x2="828" y2="122"/>
+    <line x1="765" y1="142" x2="828" y2="122"/>
+    <line x1="765" y1="142" x2="812" y2="165"/>
+  </g>
+  <g>
+    <circle cx="680" cy="52" r="4.5" fill="#38bdf8">
+      <animate attributeName="r" values="4;6;4" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="695" cy="138" r="4.5" fill="#818cf8">
+      <animate attributeName="r" values="4;5.8;4" dur="2.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="755" cy="85" r="5.5" fill="#f59e0b">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="765" cy="142" r="4.5" fill="#38bdf8"/>
+    <circle cx="825" cy="64" r="4" fill="#34d399"/>
+    <circle cx="828" cy="122" r="5" fill="#818cf8">
+      <animate attributeName="r" values="4.5;6.2;4.5" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="812" cy="165" r="3.5" fill="#f59e0b"/>
+  </g>
+
+  <!-- Live status badge -->
+  <g transform="translate(36, 28)">
+    <rect width="176" height="24" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <circle cx="15" cy="12" r="4" fill="#22c55e">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="27" y="16" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">AUTO-SYNCED PORTFOLIO</text>
+  </g>
+
+  <text x="36" y="92" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5">
+    Anmol Srivastava <tspan fill="#38bdf8" font-size="22" font-weight="500">(Dragz)</tspan>
+  </text>
+
+  <text x="36" y="124" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15">
+    AI / ML Engineer • Applied AI, RAG, Agentic Systems &amp; Computer Vision • B.Tech CSE (AI &amp; ML), IIIT Nagpur '28
+  </text>
+
+  <g transform="translate(36, 146)">
+    <rect width="585" height="28" rx="8" fill="#0f172a" stroke="#1e293b"/>
+    <text x="14" y="18" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">14 Public Source Repos  •  8 HF Artifacts  •  1 Stars  •  Synced 2026-12-06</text>
+  </g>
+</svg>
