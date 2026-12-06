@@ -75,14 +75,14 @@
 <!-- START_ACTIVITY -->
 | Repository | Primary Language | Last Pushed | Summary |
 | :--- | :--- | :--- | :--- |
+| **[anmol1140w](https://github.com/anmol1140w/anmol1140w)** | `Python` | `2026-12-06` | Active engineering repository |
 | **[constitution-rag](https://github.com/anmol1140w/constitution-rag)** | `Python` | `2026-12-06` | Evidence-grounded, claim-verified RAG system & web app for the Constitution of India (HF Dat... |
 | **[TensorTonic-Solutions](https://github.com/anmol1140w/TensorTonic-Solutions)** | `Python` | `2026-12-05` | My solutions to TensorTonic problems |
 | **[AI_CropSafe_PathPlanning_Group4](https://github.com/anmol1140w/AI_CropSafe_PathPlanning_Group4)** | `Jupyter Notebook` | `2026-11-16` | Active engineering repository |
 | **[BioRAG-Hybrid-Evaluation](https://github.com/anmol1140w/BioRAG-Hybrid-Evaluation)** | `Python` | `2026-11-12` | Active engineering repository |
-| **[anmol1140w](https://github.com/anmol1140w/anmol1140w)** | `Markdown` | `2026-10-31` | Active engineering repository |
 | **[FutureStack](https://github.com/anmol1140w/FutureStack)** | `JavaScript` | `2026-10-24` | Active engineering repository |
 
-_Last automated sync: `2026-12-06 20:29 UTC`_
+_Last automated sync: `2026-12-06 20:30 UTC`_
 <!-- END_ACTIVITY -->
 
 ---
