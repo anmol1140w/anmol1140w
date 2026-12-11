@@ -82,7 +82,7 @@
 | **[TensorTonic-Solutions](https://github.com/anmol1140w/TensorTonic-Solutions)** | `Python` | `2026-12-05` | My solutions to TensorTonic problems |
 | **[DiffMICv2_APTOS2019](https://github.com/anmol1140w/DiffMICv2_APTOS2019)** | `Jupyter Notebook` | `2026-11-18` | DiffMIC-v2 for diabetic retinopathy (APTOS 2019) with diffusion trajectory extraction, dynam... |
 
-_Last automated sync: `2026-12-10 22:22 UTC`_
+_Last automated sync: `2026-12-11 14:48 UTC`_
 <!-- END_ACTIVITY -->
 
 ---
