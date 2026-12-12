@@ -75,14 +75,14 @@
 <!-- START_ACTIVITY -->
 | Repository | Primary Language | Last Pushed | Summary |
 | :--- | :--- | :--- | :--- |
-| **[anmol1140w](https://github.com/anmol1140w/anmol1140w)** | `Python` | `2026-12-10` | Active engineering repository |
+| **[anmol1140w](https://github.com/anmol1140w/anmol1140w)** | `Python` | `2026-12-11` | Active engineering repository |
 | **[vim-remote-sensing](https://github.com/anmol1140w/vim-remote-sensing)** | `Python` | `2026-12-08` | Masked Autoencoder with Vision Mamba (Vim / SatMamba) for self-supervised representation lea... |
 | **[slot-remote-sensing](https://github.com/anmol1140w/slot-remote-sensing)** | `Python` | `2026-12-08` | Object-centric representation learning with Slot Attention for self-supervised scene decompo... |
 | **[constitution-rag](https://github.com/anmol1140w/constitution-rag)** | `Python` | `2026-12-06` | Evidence-grounded, claim-verified RAG system & web app for the Constitution of India (HF Dat... |
 | **[TensorTonic-Solutions](https://github.com/anmol1140w/TensorTonic-Solutions)** | `Python` | `2026-12-05` | My solutions to TensorTonic problems |
 | **[DiffMICv2_APTOS2019](https://github.com/anmol1140w/DiffMICv2_APTOS2019)** | `Jupyter Notebook` | `2026-11-18` | DiffMIC-v2 for diabetic retinopathy (APTOS 2019) with diffusion trajectory extraction, dynam... |
 
-_Last automated sync: `2026-12-11 14:48 UTC`_
+_Last automated sync: `2026-12-12 09:21 UTC`_
 <!-- END_ACTIVITY -->
 
 ---
