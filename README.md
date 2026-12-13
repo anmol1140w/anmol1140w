@@ -63,7 +63,7 @@
 ### 🤗 Hugging Face Hub Assets (Auto-Synced)
 
 <!-- START_HF -->
-- **Models (3):** [`effresnet_vit_model_v1`](https://huggingface.co/ANMOL1140W/effresnet_vit_model_v1), [`mae-remote-sensing`](https://huggingface.co/ANMOL1140W/mae-remote-sensing), [`vim-remote-sensing`](https://huggingface.co/ANMOL1140W/vim-remote-sensing)
+- **Models (4):** [`effresnet_vit_model_v1`](https://huggingface.co/ANMOL1140W/effresnet_vit_model_v1), [`mae-remote-sensing`](https://huggingface.co/ANMOL1140W/mae-remote-sensing), [`vim-remote-sensing`](https://huggingface.co/ANMOL1140W/vim-remote-sensing), [`slot-remote-sensing`](https://huggingface.co/ANMOL1140W/slot-remote-sensing)
 - **Datasets (3):** [`constitution-of-india-rag`](https://huggingface.co/datasets/ANMOL1140W/constitution-of-india-rag), [`cropsafe-pathplanning`](https://huggingface.co/datasets/ANMOL1140W/cropsafe-pathplanning), [`biorag-hybrid-evaluation`](https://huggingface.co/datasets/ANMOL1140W/biorag-hybrid-evaluation)
 - **Spaces (4):** [`summarizer_sentiments`](https://huggingface.co/spaces/ANMOL1140W/summarizer_sentiments), [`mae-remote-sensing`](https://huggingface.co/spaces/ANMOL1140W/mae-remote-sensing), [`cropsafe-pathplanning`](https://huggingface.co/spaces/ANMOL1140W/cropsafe-pathplanning), [`vim-remote-sensing`](https://huggingface.co/spaces/ANMOL1140W/vim-remote-sensing)
 <!-- END_HF -->
@@ -75,14 +75,14 @@
 <!-- START_ACTIVITY -->
 | Repository | Primary Language | Last Pushed | Summary |
 | :--- | :--- | :--- | :--- |
-| **[anmol1140w](https://github.com/anmol1140w/anmol1140w)** | `Python` | `2026-12-11` | Active engineering repository |
+| **[slot-remote-sensing](https://github.com/anmol1140w/slot-remote-sensing)** | `Python` | `2026-12-13` | Object-centric representation learning with Slot Attention for self-supervised scene decompo... |
+| **[anmol1140w](https://github.com/anmol1140w/anmol1140w)** | `Python` | `2026-12-12` | Active engineering repository |
 | **[vim-remote-sensing](https://github.com/anmol1140w/vim-remote-sensing)** | `Python` | `2026-12-08` | Masked Autoencoder with Vision Mamba (Vim / SatMamba) for self-supervised representation lea... |
-| **[slot-remote-sensing](https://github.com/anmol1140w/slot-remote-sensing)** | `Python` | `2026-12-08` | Object-centric representation learning with Slot Attention for self-supervised scene decompo... |
 | **[constitution-rag](https://github.com/anmol1140w/constitution-rag)** | `Python` | `2026-12-06` | Evidence-grounded, claim-verified RAG system & web app for the Constitution of India (HF Dat... |
 | **[TensorTonic-Solutions](https://github.com/anmol1140w/TensorTonic-Solutions)** | `Python` | `2026-12-05` | My solutions to TensorTonic problems |
 | **[DiffMICv2_APTOS2019](https://github.com/anmol1140w/DiffMICv2_APTOS2019)** | `Jupyter Notebook` | `2026-11-18` | DiffMIC-v2 for diabetic retinopathy (APTOS 2019) with diffusion trajectory extraction, dynam... |
 
-_Last automated sync: `2026-12-12 09:21 UTC`_
+_Last automated sync: `2026-12-13 04:16 UTC`_
 <!-- END_ACTIVITY -->
 
 ---
