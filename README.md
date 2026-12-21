@@ -82,7 +82,7 @@
 | **[constitution-rag](https://github.com/anmol1140w/constitution-rag)** | `Python` | `2026-12-06` | Evidence-grounded, claim-verified RAG system & web app for the Constitution of India (HF Dat... |
 | **[TensorTonic-Solutions](https://github.com/anmol1140w/TensorTonic-Solutions)** | `Python` | `2026-12-05` | My solutions to TensorTonic problems |
 
-_Last automated sync: `2026-12-20 21:24 UTC`_
+_Last automated sync: `2026-12-21 00:49 UTC`_
 <!-- END_ACTIVITY -->
 
 ---
@@ -91,3 +91,21 @@ _Last automated sync: `2026-12-20 21:24 UTC`_
 
 **AI / ML & Retrieval:** `PyTorch` · `Transformers` · `Hugging Face Hub` · `LangGraph` · `ChromaDB` · `BM25 / RRF` · `Groq` · `Ollama` · `OpenCV` · `scikit-learn`  
 **Backend, Data & Infra:** `Python` · `C++` · `TypeScript` · `FastAPI` · `Next.js` · `PostgreSQL` · `Redis` · `Docker` · `GitHub Actions` · `Vercel` · `Render`
+
+---
+
+### ☕ Off the Clock — The Cozy Corner
+
+<div align="center">
+
+<img src="./assets/cozy-corner.svg" alt="Dragz Cozy Corner — Life Off the Clock" width="100%" />
+
+</div>
+
+When the terminal closes (or at 6 AM when I refuse to admit it's bedtime):
+
+- **Home & Vibe:** Lucknow at heart, Nagpur for college — happiest with a warm mug, quiet late-night hours, and an overly customized Ubuntu desktop (`r/wallpaperengine` rabbit holes are real).
+- **Daily Brain-Teasers:** Surprisingly protective of my **Zip (78-day streak)** and **Sumbreak (9-day streak)**, plus Mini Sudoku, Queens, Tango, and Crossclimb whenever I want a 3-minute mental reset.
+- **Side Quests:** Messing around with Blender 3D scenes, random math puzzles, gaming with friends, and seeing just how much I can run locally without waking up the laptop fans.
+
+> *If you stumbled onto this page at 2 AM, grab something warm to drink and take a breather.* 🌙

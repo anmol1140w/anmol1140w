@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="276" viewBox="0 0 880 276" role="img" aria-label="Dragz Cozy Corner — Life Off the Clock">
+  <defs>
+    <linearGradient id="cozyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b1411"/>
+      <stop offset="55%" stop-color="#241914"/>
+      <stop offset="100%" stop-color="#2b1d16"/>
+    </linearGradient>
+    <linearGradient id="warmStripe" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="teaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm dark cocoa card -->
+  <rect width="880" height="276" rx="16" fill="url(#cozyBg)" stroke="#443025" stroke-width="1.2"/>
+  <rect x="0" y="0" width="880" height="4" rx="2" fill="url(#warmStripe)"/>
+
+  <!-- Ambient warm lamp glow -->
+  <circle cx="118" cy="148" r="95" fill="url(#lampGlow)"/>
+  <circle cx="790" cy="54" r="70" fill="url(#lampGlow)"/>
+
+  <!-- Twinkling fairy lights / stars along top right -->
+  <g>
+    <circle cx="675" cy="36" r="2.2" fill="#fde68a">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="715" cy="26" r="1.8" fill="#fdba74">
+      <animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="758" cy="40" r="2.4" fill="#fde68a">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="805" cy="28" r="1.7" fill="#fbcfe8">
+      <animate attributeName="opacity" values="1;0.35;1" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="842" cy="44" r="2.2" fill="#fde68a">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Header -->
+  <g transform="translate(28, 26)">
+    <rect width="178" height="24" rx="12" fill="#2e2019" stroke="#573d30"/>
+    <circle cx="15" cy="12" r="4" fill="#fb923c">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="27" y="16" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">OFF THE CLOCK • COZY</text>
+  </g>
+
+  <text x="222" y="42" fill="#fef3c7" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700">
+    Away from the terminal: the Dragz cozy corner
+  </text>
+
+  <!-- Left illustration: warm steaming chai mug + desk coaster -->
+  <g transform="translate(46, 84)">
+    <!-- Coaster -->
+    <ellipse cx="70" cy="138" rx="54" ry="10" fill="#3a271e" stroke="#5c3e30" stroke-width="1"/>
+    <!-- Mug handle -->
+    <path d="M 108 74 C 132 74, 132 114, 108 114" fill="none" stroke="#f5deb3" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 108 74 C 132 74, 132 114, 108 114" fill="none" stroke="#d6b48a" stroke-width="3" stroke-linecap="round"/>
+    <!-- Mug body -->
+    <rect x="30" y="60" width="80" height="74" rx="14" fill="#f5deb3" stroke="#d6b48a" stroke-width="1.5"/>
+    <!-- Warm band on mug -->
+    <rect x="30" y="88" width="80" height="22" fill="#ea580c" opacity="0.88"/>
+    <text x="70" y="103" text-anchor="middle" fill="#fffbeb" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">COZY.EXE</text>
+    <!-- Tea top -->
+    <ellipse cx="70" cy="64" rx="34" ry="7" fill="url(#teaGrad)"/>
+    <!-- Animated rising steam -->
+    <path d="M 54 50 Q 48 38 56 26 Q 63 15 55 4" fill="none" stroke="#fde68a" stroke-width="2.3" stroke-linecap="round" opacity="0.65">
+      <animate attributeName="opacity" values="0.2;0.75;0.2" dur="3.0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0,4; 0,-4; 0,4" dur="3.0s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 71 48 Q 78 35 69 22 Q 62 11 70 0" fill="none" stroke="#fdba74" stroke-width="2.3" stroke-linecap="round" opacity="0.65">
+      <animate attributeName="opacity" values="0.7;0.2;0.7" dur="3.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0,3; 0,-5; 0,3" dur="3.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 88 51 Q 83 39 90 27 Q 96 17 89 6" fill="none" stroke="#fde68a" stroke-width="2.1" stroke-linecap="round" opacity="0.55">
+      <animate attributeName="opacity" values="0.25;0.7;0.25" dur="2.7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0,4; 0,-4; 0,4" dur="2.7s" repeatCount="indefinite"/>
+    </path>
+    <text x="70" y="164" text-anchor="middle" fill="#d6c7b8" font-family="ui-monospace, Menlo, monospace" font-size="11">warm mug &amp; quiet late nights</text>
+  </g>
+
+  <!-- Right 2x2 cozy cards -->
+  <!-- Card 1 -->
+  <g transform="translate(222, 68)">
+    <rect width="302" height="86" rx="12" fill="#2a1e18" stroke="#4b3428"/>
+    <rect width="4" height="86" rx="2" fill="#f59e0b"/>
+    <text x="16" y="25" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">Home &amp; Rhythm</text>
+    <text x="16" y="46" fill="#fef3c7" font-family="system-ui, sans-serif" font-size="12">Lucknow roots, Nagpur days</text>
+    <text x="16" y="66" fill="#d6c7b8" font-family="system-ui, sans-serif" font-size="11.5">Late-night owl • frequently found tinkering at 6 AM</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(544, 68)">
+    <rect width="308" height="86" rx="12" fill="#2a1e18" stroke="#4b3428"/>
+    <rect width="4" height="86" rx="2" fill="#fb923c"/>
+    <text x="16" y="25" fill="#fdba74" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">Daily Puzzle Rituals</text>
+    <text x="16" y="46" fill="#fef3c7" font-family="system-ui, sans-serif" font-size="12">Zip (78-day streak) &amp; Sumbreak (9-day streak)</text>
+    <text x="16" y="66" fill="#d6c7b8" font-family="system-ui, sans-serif" font-size="11.5">Also: Mini Sudoku, Queens, Tango &amp; Crossclimb</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(222, 168)">
+    <rect width="302" height="86" rx="12" fill="#2a1e18" stroke="#4b3428"/>
+    <rect width="4" height="86" rx="2" fill="#f472b6"/>
+    <text x="16" y="25" fill="#f9a8d4" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">Cozy Desk &amp; Rabbit Holes</text>
+    <text x="16" y="46" fill="#fef3c7" font-family="system-ui, sans-serif" font-size="12">Ubuntu setups &amp; r/wallpaperengine hunts</text>
+    <text x="16" y="66" fill="#d6c7b8" font-family="system-ui, sans-serif" font-size="11.5">Curiosity detours: Blender 3D &amp; pure math teasers</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(544, 168)">
+    <rect width="308" height="86" rx="12" fill="#2a1e18" stroke="#4b3428"/>
+    <rect width="4" height="86" rx="2" fill="#34d399"/>
+    <text x="16" y="25" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">Downtime Mode</text>
+    <text x="16" y="46" fill="#fef3c7" font-family="system-ui, sans-serif" font-size="12">Gaming &amp; chill Discord hangouts</text>
+    <text x="16" y="66" fill="#d6c7b8" font-family="system-ui, sans-serif" font-size="11.5">Making the laptop fan whisper instead of roar</text>
+  </g>
+</svg>
