@@ -65,7 +65,7 @@
 <!-- START_HF -->
 - **Models (4):** [`effresnet_vit_model_v1`](https://huggingface.co/ANMOL1140W/effresnet_vit_model_v1), [`mae-remote-sensing`](https://huggingface.co/ANMOL1140W/mae-remote-sensing), [`vim-remote-sensing`](https://huggingface.co/ANMOL1140W/vim-remote-sensing), [`slot-remote-sensing`](https://huggingface.co/ANMOL1140W/slot-remote-sensing)
 - **Datasets (3):** [`constitution-of-india-rag`](https://huggingface.co/datasets/ANMOL1140W/constitution-of-india-rag), [`cropsafe-pathplanning`](https://huggingface.co/datasets/ANMOL1140W/cropsafe-pathplanning), [`biorag-hybrid-evaluation`](https://huggingface.co/datasets/ANMOL1140W/biorag-hybrid-evaluation)
-- **Spaces (4):** [`summarizer_sentiments`](https://huggingface.co/spaces/ANMOL1140W/summarizer_sentiments), [`mae-remote-sensing`](https://huggingface.co/spaces/ANMOL1140W/mae-remote-sensing), [`cropsafe-pathplanning`](https://huggingface.co/spaces/ANMOL1140W/cropsafe-pathplanning), [`vim-remote-sensing`](https://huggingface.co/spaces/ANMOL1140W/vim-remote-sensing)
+- **Spaces (4):** [`cropsafe-pathplanning`](https://huggingface.co/spaces/ANMOL1140W/cropsafe-pathplanning), [`vim-remote-sensing`](https://huggingface.co/spaces/ANMOL1140W/vim-remote-sensing), [`summarizer_sentiments`](https://huggingface.co/spaces/ANMOL1140W/summarizer_sentiments), [`mae-remote-sensing`](https://huggingface.co/spaces/ANMOL1140W/mae-remote-sensing)
 <!-- END_HF -->
 
 ---
@@ -82,7 +82,7 @@
 | **[constitution-rag](https://github.com/anmol1140w/constitution-rag)** | `Python` | `2026-12-06` | Evidence-grounded, claim-verified RAG system & web app for the Constitution of India (HF Dat... |
 | **[TensorTonic-Solutions](https://github.com/anmol1140w/TensorTonic-Solutions)** | `Python` | `2026-12-05` | My solutions to TensorTonic problems |
 
-_Last automated sync: `2026-12-30 23:29 UTC`_
+_Last automated sync: `2026-12-31 05:57 UTC`_
 <!-- END_ACTIVITY -->
 
 ---
